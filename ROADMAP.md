@@ -1,6 +1,8 @@
 # Roadmap
 
-[技术与劳动第一版](studies/technology-labour/synthesis.md)已完成。M0 已备校准材料，独立判读未验收。M1 已[选题](research/pilot-decision.md)。M2 完成三组情境的比较。M3 及以后保留为后续设计。当前只执行[研究计划中的复核表](RESEARCH_PLAN.md)。
+[中国篇](studies/china-technology-labour/README.md)新增晚清纺织、东莞转岗和平台计时三个案例，日常查证优先处理中国材料。
+
+[英美篇第一版](studies/technology-labour/synthesis.md)已完成。M0 已备校准材料，独立判读未验收。M1 已[选题](research/pilot-decision.md)。M2 完成三组情境的比较。M3 及以后保留为后续设计。当前只执行[研究计划中的复核表](RESEARCH_PLAN.md)。
 
 ## M0 — 方法校准
 

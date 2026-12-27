@@ -2,7 +2,15 @@
 
 > 不以“谁提出了什么答案”为中心，而追踪：一个问题何时出现、如何被表述、为什么在当时成为问题、后来又怎样变形或消失。
 
-## 从这里读
+## 从中国的技术与劳动读起
+
+**[省下来的工，算在谁的账上？](studies/china-technology-labour/README.md)**
+
+晚清的一篇报论，前面说洋纱夺了本地生意，后面却赞许买洋纱来织布。东莞一家厂少用人就能生产同样的货，工人却可能要停工三个月才能学会新手艺。福州一名骑手已经走进小区，手机定位还留在八百米外。三笔账分别记下了什么，又漏掉了谁？
+
+[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [核对原文](studies/china-technology-labour/sources.md)
+
+## 英美篇
 
 **[收音机厂的工作，能补偿一位音乐家吗？](studies/technology-labour/synthesis.md)**
 
@@ -14,7 +22,7 @@
 
 | 从哪个问题读起 | 目前可以读到什么 |
 |---|---|
-| [技术与劳动](studies/technology-labour/README.md) | 三章、总论与专题笔记。另有[当 AI 增加了维护者的审查工作](studies/technology-labour/2025-2026-postgresql-ai-maintainer-bottleneck.md)这一当代个案 |
+| 技术与劳动 | [中国篇](studies/china-technology-labour/README.md)与[英美篇](studies/technology-labour/README.md)各有三章。另有[当 AI 增加了维护者的审查工作](studies/technology-labour/2025-2026-postgresql-ai-maintainer-bottleneck.md)这一当代个案 |
 | [知识与身份](studies/1949-intellectual-transition/synthesis.md) | 1949—1956 年，知识分子怎样先后进入国家建设、思想改造和科学工作的讨论？另见[选题调查](research/pilot-candidates/knowledge-identity.md) |
 | [文学有什么用](research/pilot-candidates/literature-use.md) | 选题调查与[王尔德 1890 年答辩的原文定位](research/pilot-candidates/sources/wilde-1890-replies.md) |
 | [机器智能](studies/1972-1973-ai-field-coherence/README.md) | 1972—1973 年英国争论中，人工智能算不算一个统一领域？对读[机器能否思考](research/pilot-candidates/machine-thinking.md) |
