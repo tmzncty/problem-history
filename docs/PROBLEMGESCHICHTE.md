@@ -247,8 +247,10 @@ reformulated / narrowed / broadened / split / merged / displaced / revived
 
 先读[哈特曼与伽达默尔](method-lineage/HARTMANN-GADAMER.md)，再对照[哈特曼术语的时间分层](method-lineage/HARTMANN-TEMPORAL-LAYERS.md)，免得把后期术语直接放回早期论文。另有[纳托普](method-lineage/NATORP-SYSTEM-PROBLEM.md)和[翁格尔](method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md)的专题笔记。下列清单保留待复核的问题。
 
-- [ ] 直接精读 Hartmann 1909/1910《Zur Methode der Philosophiegeschichte》，抽取他的 problem / Problemlage / Problemstellung 层级；
-- [ ] 精读 Gadamer 对“同一问题”假设的反驳，判断能否直接转成 identity-check；
+- [x] 整理 Hartmann 1909/1910 年论文的书目信息与二手研究，区分 Problemgehalt、Problemlage 和 Problemstellung 的使用层次。
+- [ ] 逐页核对《Zur Methode der Philosophiegeschichte》原刊或 1958 年重印本，补齐术语和论证所在页码。
+- [x] 对照 Gadamer 1924 年与 1960 年的论述，整理他对跨时代“同一问题”的质疑，提出历史动机检验（Historical Motivation Test）候选。
+- [ ] 复核 1924 年德文原词，再用技术与劳动案例回测候选检验。回测前不把它设为自动判定规则。
 - [ ] 调查 Rudolf Unger 的文学史 Problemgeschichte，与 Werle 的修订方案比较；
 - [ ] 研究 Oexle 所谓 Max Weber “Geschichte als Problemgeschichte”，严格区分科学史中的研究问题与行动者问题；
 - [ ] 对 Werle 的实际文学史案例做一次反向标注，看 Problem Episode schema 能不能无损表达；
