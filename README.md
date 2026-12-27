@@ -2,6 +2,37 @@
 
 > 不以“谁提出了什么答案”为中心，而追踪：一个问题何时出现、如何被表述、为什么在当时成为问题、后来又怎样变形或消失。
 
+## 从中国的技术与劳动读起
+
+**[省下来的工，算在谁的账上？](studies/china-technology-labour/README.md)**
+
+晚清的一篇报论，前面说洋纱夺了本地生意，后面却赞许买洋纱来织布。东莞一家厂少用人就能生产同样的货，工人却可能要停工三个月才能学会新手艺。福州一名骑手已经走进小区，手机定位还留在八百米外。三笔账分别记下了什么，又漏掉了谁？
+
+[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [核对原文](studies/china-technology-labour/sources.md)
+
+## 英美篇
+
+**[收音机厂的工作，能补偿一位音乐家吗？](studies/technology-labour/synthesis.md)**
+
+1929 年，美国参议院一份报告问，告诉一位毕生钻研技艺的音乐家，收音机厂也许在招工，对他有什么用？沿着这个例子，我们回看英国织工怎样争取救济，再看美国调查者怎样追踪失业者，最后读一群人为什么提出把收入同职位分开。
+
+[英国织工](studies/technology-labour/episodes/01_machinery.md) → [技术性失业](studies/technology-labour/episodes/02_unemployment.md) → [自动化与收入](studies/technology-labour/episodes/03_automation.md)　·　[逐条查证](studies/technology-labour/sources.md)
+
+## 六条阅读路径
+
+| 从哪个问题读起 | 目前可以读到什么 |
+|---|---|
+| 技术与劳动 | [中国篇](studies/china-technology-labour/README.md)与[英美篇](studies/technology-labour/README.md)各有三章。另有[当 AI 增加了维护者的审查工作](studies/technology-labour/2025-2026-postgresql-ai-maintainer-bottleneck.md)这一当代个案 |
+| [知识与身份](studies/1949-intellectual-transition/synthesis.md) | 1949—1956 年，知识分子怎样先后进入国家建设、思想改造和科学工作的讨论？另见[选题调查](research/pilot-candidates/knowledge-identity.md) |
+| [文学有什么用](research/pilot-candidates/literature-use.md) | 选题调查与[王尔德 1890 年答辩的原文定位](research/pilot-candidates/sources/wilde-1890-replies.md) |
+| [机器智能](studies/1972-1973-ai-field-coherence/README.md) | 1972—1973 年英国争论中，人工智能算不算一个统一领域？对读[机器能否思考](research/pilot-candidates/machine-thinking.md) |
+| [制度与标准](studies/institutional-methods/README.md) | 为什么统一公文纸曾经省钱，后来却需要改尺寸？另有[FIPS 撤销例外](research/fips-withdrawal-1998-exceptions.md) |
+| [国家与治理](studies/technology-labour/1945-1946-s380-to-employment-act-reformulation.md) | 从就业立法到[国会如何获得信息](studies/institutional-methods/1928-1954-reporting-demand-shift.md)。另存[现代国家选题调查](research/pilot-candidates/modern-state-modernization.md) |
+
+路径按读者的问题编排。相邻链接不代表已经证明历史传承。旧文的文件名和引用位置保持不变。
+
+[进度与待查问题](RESEARCH_PLAN.md) · [路线图](ROADMAP.md) · [选题经过](research/pilot-decision.md) · [方法文献](docs/PRIOR_ART.md) · [怎样判断问题的同一性](docs/IDENTITY-CHECK.md)
+
 ## 核心想法
 
 通常的思想史容易写成：
@@ -80,9 +111,9 @@ status: transformed   # emerged / active / transformed / displaced / dormant
 5. **反对目的论。** 不能把过去写成通往今天正确答案的预备阶段。
 6. **保留竞争问题框架。** 同一时期不同群体可能根本不承认对方的问题设定。
 
-## 第一批适合试做的题目
+## 最初提出的五个候选
 
-这些只是测试题，不预设结论：
+[候选调查](research/pilot-selection.md)及[选题决议](research/pilot-decision.md)记录了选择技术与劳动的理由。
 
 - “文学有什么用？”如何在不同制度环境中被重新提出；
 - “知识如何成为一种身份？”从士、学者、专家到职业知识人的变化；
@@ -90,33 +121,34 @@ status: transformed   # emerged / active / transformed / displaced / dormant
 - “中国如何成为现代国家？”不同阶段的问题前提如何变化；
 - “技术会不会替代人？”机械化、自动化、计算机化、AI 化是否真是同一个问题。
 
-## 推荐目录
+## 从研究笔记读起
 
-```text
-problems/
-└── <problem-id>/
-    ├── README.md
-    ├── episodes/
-    │   ├── 01_<period>.md
-    │   └── 02_<period>.md
-    ├── sources.md
-    ├── formulations.csv
-    └── synthesis.md
+这些笔记按原稿保留，文中的“本轮”和“下一步”对应各自写作时间。整理时核对了文件版本和出处，原始史料仍须按各篇所列的版本、页码与疑点复核。候选题是否进入试点，见[选题记录](research/pilot-selection.md)。
 
-docs/
-├── PRIOR_ART.md
-├── METHOD.md
-└── DATA_MODEL.md
-```
+**问题史方法与文学**
 
-## 第一阶段验收
+- [哈特曼与伽达默尔怎样判断问题的同一性](docs/method-lineage/HARTMANN-GADAMER.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/HARTMANN-GADAMER.md)
+- [哈特曼在 1909、1921 和 1936 年的术语层次](docs/method-lineage/HARTMANN-TEMPORAL-LAYERS.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/HARTMANN-TEMPORAL-LAYERS.md)
+- [纳托普的体系顺序与历史顺序](docs/method-lineage/NATORP-SYSTEM-PROBLEM.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/NATORP-SYSTEM-PROBLEM.md)
+- [翁格尔的文学问题史](docs/method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md)
+- [文学有什么用？](research/pilot-candidates/literature-use.md) · [王尔德 1890 年的答辩信](research/pilot-candidates/sources/wilde-1890-replies.md)（据后出文集的电子转录，原报待校）
 
-- [ ] 建立方法文献地图，明确与 Collingwood、Skinner、Koselleck、Foucault 等路径的关系；
-- [ ] 选择一个跨度至少 50 年的问题；
-- [ ] 找出至少 3 次问题表述真正发生变化的节点；
-- [ ] 每个节点给出原始文本证据；
-- [ ] 单独列出“后见之明风险”；
-- [ ] 最后形成一张“问题如何变形”的图，而不是人物观点排行榜。
+**技术与劳动**
+
+- [1922—1926 年，如何统计就业](studies/technology-labour/1922-1926-employment-measurement-program.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/a6dfbc3028283731b35c529fe133a0aaf5c80eef/studies/technology-labour/1922-1926-employment-measurement-program.md)
+- [1927—1928 年，技术性失业调查的前史](studies/technology-labour/1927-1928-technological-unemployment-prehistory.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/e0bb0e8fa2e6d0bf5269183f813057e78b401e6a/studies/technology-labour/1927-1928-technological-unemployment-prehistory.md)
+- [2000 年 12 月，汉弗莱—霍金斯法相关替代条文](studies/technology-labour/2000-december-humphrey-hawkins-replacement-stabilization.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/b93b1768d1cee2ee83f68ab7879582d39122cf4a/studies/technology-labour/2000-december-humphrey-hawkins-replacement-stabilization.md)
+
+## 目录与校验
+
+- [studies](studies/) 保存正文、考证和方法测试。每项研究的 README 给出阅读顺序。
+- [research](research/) 保存候选调查、选题记录和未定线索。
+- [docs](docs/) 保存方法、[常见误判](docs/FAILURE-MODES.md)及[引用规范](docs/SOURCE-CITATION.md)。
+- [数据说明](docs/DATA_MODEL.md)区分 Markdown 正文与用于程序测试的虚构 JSON 案例。程序校验引用和结构，历史关系须另行论证。
+
+## 第一轮结果
+
+已写成[三章与总论](studies/technology-labour/README.md)，取材跨度超过五十年。[总论](studies/technology-labour/synthesis.md)列出三组不同提问及其分叉、反证和史料缺口。没有把三组材料写成已经证实的单线传承。方法校准的独立判读仍待核验，见[进度](RESEARCH_PLAN.md)。
 
 ## 一个最重要的提醒
 

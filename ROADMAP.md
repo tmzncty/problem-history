@@ -1,15 +1,17 @@
 # Roadmap
 
-问题史先做方法实验，再谈平台、图谱或大规模语料。
+[中国篇](studies/china-technology-labour/README.md)新增晚清纺织、东莞转岗和平台计时三个案例，日常查证优先处理中国材料。
+
+[英美篇第一版](studies/technology-labour/synthesis.md)已完成。M0 已备校准材料，独立判读未验收。M1 已[选题](research/pilot-decision.md)。M2 完成三组情境的比较。M3 及以后保留为后续设计。当前只执行[研究计划中的复核表](RESEARCH_PLAN.md)。
 
 ## M0 — 方法校准
 
 - [x] `docs/METHOD.md`：Problem Episode 定义与执行流程；
 - [x] `docs/IDENTITY-CHECK.md`：问题同一性、连续性与后继关系的裁决规则；
 - [x] `docs/FAILURE-MODES.md`：后见之明、永恒问题幻觉、同词=同问题等错误；
-- [ ] `schemas/problem-episode.schema.json`；
+- [x] `schemas/problem-episode.schema.json`（Draft 2020-12 原型、虚构 fixtures 与 validator）；
 - [x] 设计边类型：`continuous / reformulated / transformed_successor / split / merged / displaced / revived / analogy_only / unrelated / undetermined`；
-- [x] 建立 source citation 最小规范：`docs/SOURCE-CITATION.md`。
+- [x] 建立 source citation 最小规范：`docs/SOURCE-CITATION.md`；数据合同细节见 `docs/DATA_MODEL.md`。
 
 ### M0 验收
 
@@ -54,27 +56,23 @@
 
 ## M2 — 单问题、三情境 pilot
 
-选择一个问题，至少建立 3 个 Problem Episodes。
+[三章及关系记录](studies/technology-labour/README.md) · [原文定位](studies/technology-labour/sources.md) · [比较与反证](studies/technology-labour/synthesis.md)
 
 每个 episode 必须有：
 
-- [ ] 时间与社会/制度语境；
-- [ ] 历史行动者自己的问题表述；
-- [ ] presuppositions；
-- [ ] 同时期竞争表述；
-- [ ] 可接受答案空间；
-- [ ] 至少 3 条一手证据；
-- [ ] 与前后 episode 的关系说明；
-- [ ] 通过 `docs/IDENTITY-CHECK.md` 的 episode relation 检查；
-- [ ] “为什么不是同一个问题换了个人说”论证。
+- [x] 时间与社会/制度语境；
+- [x] 历史行动者自己的问题表述；
+- [x] presuppositions；
+- [x] 同时期竞争表述；
+- [x] 可接受答案空间；
+- [x] 至少 3 条一手证据；
+- [x] 与前后 episode 的关系说明；
+- [x] 通过 `docs/IDENTITY-CHECK.md` 的 episode relation 检查；
+- [x] “为什么不是同一个问题换了个人说”论证。
 
 ### 验收
 
-最终 synthesis 中至少出现一次：
-
-> “旧问题没有被回答，而是被另一个问题框架取代。”
-
-但只有证据真的支持时才能这样写；不能为了满足验收硬凑。
+检查同一性假设是否经得住反证。允许得到分叉、可比较而无传承证据或关系未定的结论。本轮没有证实完整的跨国继承关系，不强求出现问题取代的结论。
 
 ---
 
@@ -145,7 +143,7 @@ Problem A
 
 ---
 
-## AI 可直接领取的第一批任务
+## 初建时的任务说明（存档）
 
 ### Task A — 方法谱系阅读
 

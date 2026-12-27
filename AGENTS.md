@@ -74,18 +74,13 @@ candidate / lead / anomaly
 
 不能直接成为历史结论。任何重要断点必须回到原始文本核验。
 
-## 默认研究循环
+## 选题与收尾
 
-1. 检查当前研究状态；
-2. 从 `RESEARCH_PLAN.md` 选择最早依赖满足的任务；
-3. 做 literature/source audit；
-4. 收集并定位原始文本；
-5. 区分 formulation/presupposition/inference；
-6. 主动寻找反例和竞争框架；
-7. 写 episode/synthesis；
-8. 对照 `FAILURE-MODES` 自检；
-9. 提交 checkpoint；
-10. 没有真正 blocker 时继续。
+日常研究只从 [RESEARCH_PLAN.md](RESEARCH_PLAN.md) 顶部两张复核表中取一项，优先中国篇。各篇按本地行动者的原话和制度条件查证，不预设跨国传承。先对照主分支、在审 PR、总论和有关章节，写明哪条判断会因本次查证而改变。旧文末尾的后续建议和历史阶段清单只作背景。
+
+查到原文后同时核对竞争解释、来源位置和反例。回写原章节及史料表，必要时修正总论和关系记录，更新复核状态。一次只回答一个问题。发现另一个适合独立研究的对象时，停止沿该线索扩写。没有可推进项时结束，等维护者指定新问题。
+
+修改后运行 `python scripts/validate_markdown_episode_refs.py`。若涉及数据合同，另按 [数据说明](docs/DATA_MODEL.md) 执行相应校验。
 
 ## 研究诚实规则
 

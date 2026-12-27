@@ -1,19 +1,56 @@
-# RESEARCH_PLAN.md — Problem History
+# 问题史研究计划
+
+## 当前研究范围
+
+**当前先查中国的技术与劳动。** [中国篇](studies/china-technology-labour/README.md)和[出处](studies/china-technology-labour/sources.md)按本地争议组织。优先寻找当事人自己留下的文本、账册、规则与同期报道。每次只查一项，不把英美分期或术语直接套过来。
+
+### 中国篇优先
+
+| 编号 | 待查问题 | 可以怎样改变正文 | 状态 |
+|---|---|---|---|
+| CN1 | 2014—2016 年东莞改造生产线后，原岗位工人的培训名额、学费和学习期间工资由谁安排？ | 找到同厂前后对照的招训材料、工会记录或工人访谈。区分企业内训与自费报名，检验第二章对转岗成本的判断 | 待查 |
+| CN2 | 2021—2025 年送餐定位错位或提前报出餐后，骑手申诉能否更正记录和结算？ | 限同一城市、平台、用工类型和规则版本，找一笔公开可核的处理经过。区分补时、免扣款与积分恢复 | 待查 |
+| CN3 | 1892 年福建以洋纱织土布一事，奏折和报纸各记了哪些工序、工价和参与者？ | 校《申报》原页和所称闽浙总督奏片，查本地织户或招徒记录。没有纺妇材料时保留空白 | 待查 |
+| CN4 | 东莞 2015 年“减少用工 7.1 万人”按申报预估、验收实绩还是企业报告计算？ | 追到原始申报表、验收办法或统计说明，只订正第二章口径。不可据此推算失业人数 | 待查 |
+| CN5 | 薛福成日记两条二十三日记在早期刻本中如何标日？ | 核卷、叶、日次和议者段异文，不擅改日期 | 待查 |
+| CN6 | 1894 年 4 月 2 日《申报》所续前稿是哪一篇？ | 校相邻各期原版篇名和衔接文字，明确是否同一组报论 | 待查 |
+
+### 英美篇保留复核
+
+[英美三章](studies/technology-labour/README.md)与[史料表](studies/technology-labour/sources.md)继续保留。中国篇有可推进项时先查中国。中国项都已处理或确有来源障碍，才按下表补证。下次运行重新从中国篇检查。
+
+| 编号 | 待查问题 | 可以怎样改变正文 | 状态 |
+|---|---|---|---|
+| B1 | 1928—1937 年美国职业乐师或其工会如何描述有声电影、广播或录音对演奏机会的影响？ | 对照参议院报告第 V 页的假设，补入一位有出处的当事人或组织。分清乐师、工会与委员会，不能拿行业宣传当个体经历 | 待查 |
+| A1 | 1817—1848 年英国棉织工本人怎样在请愿原件或证词中解释工资下降？ | 对照卡莱尔、曼彻斯特、博尔顿的议会转述，检验机器归因及救济诉求 | 待查 |
+| C1 | 1964—1966 年《三重革命》或其反对者有没有直接回应对方关于就业与收入的前提？ | 查听证、公开答复或同期评论原页，补强或修正第三章关于接收与反驳的判断 | 待查 |
+| BC | 1964—1966 年委员会是否直接援引 1937 年研究对总量和个人处境的区分？ | 只查正文、注释、工作报告或听证中的明确引用与用途。若只继承测量技术，维持未定 | 待查 |
+| B2 | 参议院报告罗马页 V、Green 第 60 页和 Commons 第 241 页的扫描件是否支持转写？ | 用原页核校三处定位及上下文，记录版本与勘误。仅重复 OCR 不算进展 | 待查 |
+
+### 每次只处理一行
+
+1. 读主分支、最近提交、相关未合并 PR 和上次查证记录。按表序选第一条可推进的待查项。已有 PR 的跳过，先前受阻的只有新馆藏、可访问原页或具体新线索出现时才重试。
+2. 开始前指出要检验的章节与判断。沿引文查证时，只跟到能回答该判断的原文。就业法沿革、货币政策、印刷、标准、软件项目都已另列，不能从它们另起日更课题。
+3. 每项最多形成一个小改动。有实质进展时，正文、史料表和本表一起更新。将状态改为“已核”“证据不足”或“受阻”，写明依据及重开条件。无有效证据不改正文，不把检索无果写成历史结论。
+4. 一个判断得到处理即停。所有项已核、受阻、证据不足或在审时静默结束。不得自行加行、改研究范围或回到旧文末尾的待办。新的选题由维护者另定。
+
+下列阶段保留原研究设计，供核对完成度。日更选题以上方两表为准，先中国，后英美。
 
 ## Phase 0 — Method calibration
 
-- [ ] `docs/METHOD.md`：Problem Episode、formulation、presupposition、answer-space、competition；
-- [ ] `docs/FAILURE-MODES.md`：至少 10 类后见之明/同词同问题/线性进步等错误，并配 AI 自检问题；
-- [ ] `schemas/problem-episode.schema.json`；
-- [ ] 关系类型：reformulated / narrowed / broadened / split / merged / displaced / revived；
-- [ ] source citation 最小规范；
-- [ ] 5 段历史文本的双-agent 校准 fixture。
+- [x] `docs/METHOD.md`：Problem Episode、formulation、presupposition、answer-space、competition；
+- [x] `docs/FAILURE-MODES.md`：至少 10 类后见之明/同词同问题/线性进步等错误，并配 AI 自检问题；
+- [x] `schemas/problem-episode.schema.json`（Draft 2020-12 原型、虚构 fixtures 与 validator）；
+- [x] 关系类型：continuous / reformulated / transformed_successor / split / merged / displaced / revived / analogy_only / unrelated / undetermined；
+- [x] source citation 最小规范（见 `docs/DATA_MODEL.md`）；
+- [x] [五段校准文本与参照答案](studies/m0-calibration/machine-intelligence/README.md)已备。
+- [ ] 两份独立盲判和分歧复核记录。
 
 验收：能稳定区分“明确问题 / 可支持前提 / 研究者推断”。若做不到，先改方法。
 
 ## Phase 1 — Pilot selection
 
-对五个候选做小型查重：
+[五题比较](research/pilot-selection.md)与[选题决议](research/pilot-decision.md)已完成。候选包括
 
 1. 文学有什么用；
 2. 知识与身份；
@@ -27,19 +64,19 @@
 
 ## Phase 2 — Source pack
 
-为选定 pilot 建立可定位的一手材料包：
+已建立[史料表](studies/technology-labour/sources.md)，转写、原页和沿用的考证分开标注。
 
-- [ ] 不同时点的历史文本；
-- [ ] 制度/教育/出版/技术语境材料（按题目需要）；
-- [ ] edition/page/date metadata；
-- [ ] 竞争群体材料；
-- [ ] 明确记录缺失与代表性偏差。
+- [x] 不同时点的历史文本；
+- [x] 制度/教育/出版/技术语境材料（按题目需要）；
+- [x] edition/page/date metadata；
+- [x] 竞争群体材料；
+- [x] 明确记录缺失与代表性偏差。
 
 此阶段只证明材料基础，不急着写总论。
 
 ## Phase 3 — Three Problem Episodes
 
-至少建立 3 个真正可区分的 episode。每个包含：
+已完成[三章](studies/technology-labour/README.md)。每个包含：
 
 - context；
 - actor formulation；
@@ -54,7 +91,7 @@
 
 ## Phase 4 — Synthesis
 
-写 `synthesis.md`，重点解释 formulation 和可问范围如何改变。不得预设一定存在“旧问题被新问题取代”；只有材料支持时才这样判断。
+已完成[总论与分叉图](studies/technology-labour/synthesis.md)，重点解释 formulation 和可问范围如何改变。不得预设一定存在“旧问题被新问题取代”；只有材料支持时才这样判断。
 
 同时生成一张问题变形图，允许分叉、竞争、断裂和 dormant，不强迫线性链。
 
@@ -87,4 +124,4 @@
 - 主动找竞争框架和反例；
 - 不按今天的问题强迫过去；
 - 不以算法输出代替史料判断；
-- checkpoint 后继续。
+- 单次查证结束后按当前范围停笔。
