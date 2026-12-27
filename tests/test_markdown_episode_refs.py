@@ -78,9 +78,17 @@ class MarkdownEpisodeReferenceTests(unittest.TestCase):
         self.write(f"episodes/{names[1]}", episode("second", "first"))
         self.write("README.md", readme([("first", "second")]))
 
-    def test_checked_in_study_is_valid(self) -> None:
+    def test_checked_in_studies_are_valid(self) -> None:
         counts = validate_studies(REPO_ROOT / "studies")
-        self.assertEqual(counts, {"episodes": 3, "relations": 2})
+        self.assertEqual(counts, {"episodes": 6, "relations": 4})
+
+    def test_dated_research_notes_have_reading_index_links(self) -> None:
+        for name in ("technology-labour", "institutional-methods"):
+            folder = REPO_ROOT / "studies" / name
+            index = (folder / "README.md").read_text(encoding="utf-8")
+            for note in sorted(folder.glob("[0-9]*.md")):
+                with self.subTest(note=note.name):
+                    self.assertIn(f"]({note.name})", index)
 
     def test_file_names_do_not_define_episode_identity(self) -> None:
         self.valid_graph(("renamed-later.md", "unrelated-file-name.md"))
