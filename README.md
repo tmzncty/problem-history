@@ -90,6 +90,24 @@ status: transformed   # emerged / active / transformed / displaced / dormant
 - “中国如何成为现代国家？”不同阶段的问题前提如何变化；
 - “技术会不会替代人？”机械化、自动化、计算机化、AI 化是否真是同一个问题。
 
+## 从研究笔记读起
+
+这些笔记按原稿保留，文中的“本轮”和“下一步”对应各自写作时间。整理时核对了文件版本和出处，原始史料仍须按各篇所列的版本、页码与疑点复核。候选题是否进入试点，见[选题记录](research/pilot-selection.md)。
+
+**问题史方法与文学**
+
+- [哈特曼与伽达默尔怎样判断问题的同一性](docs/method-lineage/HARTMANN-GADAMER.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/HARTMANN-GADAMER.md)
+- [哈特曼在 1909、1921 和 1936 年的术语层次](docs/method-lineage/HARTMANN-TEMPORAL-LAYERS.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/HARTMANN-TEMPORAL-LAYERS.md)
+- [纳托普的体系顺序与历史顺序](docs/method-lineage/NATORP-SYSTEM-PROBLEM.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/NATORP-SYSTEM-PROBLEM.md)
+- [翁格尔的文学问题史](docs/method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/bf24a524f0d5cf2fdc21fecda1e9dad126c35bd8/docs/method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md)
+- [文学有什么用？](research/pilot-candidates/literature-use.md) · [王尔德 1890 年的答辩信](research/pilot-candidates/sources/wilde-1890-replies.md)（据后出文集的电子转录，原报待校）
+
+**技术与劳动**
+
+- [1922—1926 年，如何统计就业](studies/technology-labour/1922-1926-employment-measurement-program.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/a6dfbc3028283731b35c529fe133a0aaf5c80eef/studies/technology-labour/1922-1926-employment-measurement-program.md)
+- [1927—1928 年，技术性失业调查的前史](studies/technology-labour/1927-1928-technological-unemployment-prehistory.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/e0bb0e8fa2e6d0bf5269183f813057e78b401e6a/studies/technology-labour/1927-1928-technological-unemployment-prehistory.md)
+- [2000 年 12 月，汉弗莱—霍金斯法相关替代条文](studies/technology-labour/2000-december-humphrey-hawkins-replacement-stabilization.md) · [分支原稿](https://github.com/tmzncty/problem-history/blob/b93b1768d1cee2ee83f68ab7879582d39122cf4a/studies/technology-labour/2000-december-humphrey-hawkins-replacement-stabilization.md)
+
 ## 推荐目录
 
 ```text

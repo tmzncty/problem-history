@@ -245,7 +245,7 @@ reformulated / narrowed / broadened / split / merged / displaced / revived
 
 ## 9. 下一步调查清单
 
-这轮只完成了命名和方法谱系的第一层查重。后面最值得继续挖的是：
+先读[哈特曼与伽达默尔](method-lineage/HARTMANN-GADAMER.md)，再对照[哈特曼术语的时间分层](method-lineage/HARTMANN-TEMPORAL-LAYERS.md)，免得把后期术语直接放回早期论文。另有[纳托普](method-lineage/NATORP-SYSTEM-PROBLEM.md)和[翁格尔](method-lineage/UNGER-LITERARY-PROBLEMGESCHICHTE.md)的专题笔记。下列清单保留待复核的问题。
 
 - [ ] 直接精读 Hartmann 1909/1910《Zur Methode der Philosophiegeschichte》，抽取他的 problem / Problemlage / Problemstellung 层级；
 - [ ] 精读 Gadamer 对“同一问题”假设的反驳，判断能否直接转成 identity-check；
