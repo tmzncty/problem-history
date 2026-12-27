@@ -33,4 +33,55 @@
 
 另读 [1998 年 FIPS 撤销提案中的三项例外](../../research/fips-withdrawal-1998-exceptions.md)。这篇仅作标准史对照，暂无证据将其接入纸张制度的沿革。
 
+## 延伸阅读
+
+### 定期报告的删减、索取与审查
+
+- [1911–1954: Indian fiscal reporting from statutory artifact to differentiated access routes](1911-1954-indian-fiscal-report-distribution-to-demand-route.md)
+- [1911–1954: differential pruning of two Indian fiscal-reporting artifacts](1911-1954-indian-fiscal-reports-differential-pruning.md)
+- [1926–1928: Bureau of Efficiency report-stock survey to mass repeal](1926-1928-bureau-efficiency-report-stock-survey-to-mass-repeal.md)
+- [1927–1928: committee reorganization as institutional context for the report-pruning demand route](1927-1928-oversight-committee-reorganization-and-demand-route.md)
+- [1928–1941–1945: direct precedent and predecessor memory in federal report pruning](1928-1941-1945-report-pruning-direct-precedent-and-revival.md)
+- [1928–1947: the Senate five-member information threshold changes capacity without changing text](1928-1947-senate-five-member-threshold-capacity-break.md)
+- [1928–1950: a fixed five-member information threshold changes institutional capacity as the Senate committee grows](1928-1950-senate-five-member-threshold-capacity-drift.md)
+- [1928: House committee adds a demand-route safeguard to mass report pruning](1928-house-added-demand-route-after-report-pruning.md)
+- [1928: House seven-member and Senate five-member information-request thresholds were structurally asymmetric](1928-house-seven-vs-senate-five-threshold-asymmetry.md)
+- [1928: the seven-member information threshold had non-majoritarian capacity, but its original purpose remains unproved](1928-seven-member-threshold-nonmajoritarian-capacity.md)
+- [1940–1941: a Bureau-of-the-Budget survey reopens statutory report pruning before the 1945 round](1940-1941-report-pruning-bureau-survey-intermediate-episode.md)
+- [1945–1960: two rescued Indian-affairs reports return to the repeal path](1945-1960-indian-report-rescue-to-later-repeal.md)
+- [1945 H.R. 2504: a named report-pruning rescue at the House floor gate](1945-indian-report-rescue-ranking-minority-floor-filter.md)
+- [1945: H.R. 2504 used an explicit committee-chair objection filter](1945-report-pruning-explicit-chairman-objection-filter.md)
+- [1945: report-pruning candidates were filtered during committee review before enactment](1945-report-pruning-hearing-filter-before-enactment.md)
+- [1954–1965: report pruning becomes a recurring review cycle](1954-1965-report-pruning-recurring-review-cycle.md)
+- [1954 House floor rationale: cost/utility test and committee-level rescues](1954-house-floor-cost-utility-and-committee-rescues.md)
+
+### 委员会监督、定期评估与自动失效
+
+- [1946–1974: from consuming submitted reports to commissioning evaluation](1946-1974-from-report-consumption-to-evaluation-production.md)
+- [1946: “continuous watchfulness” and reports as inputs to standing-committee oversight](1946-continuous-watchfulness-reports-as-oversight-input.md)
+- [1961–1968: periodic grant review loses its automatic-termination teeth](1961-1968-periodic-grant-review-automatic-termination.md)
+- [1964–1968: periodic grant review, sunset enforcement, and conference removal](1964-1968-grant-review-sunset-design-and-conference-removal.md)
+- [1965–1995: report pruning becomes a default-sunset regime](1965-1995-report-pruning-to-default-sunset.md)
+
+### 石油污染研究报告与协调机制
+
+- [1990–2021 ICCOPR: external review was original architecture; 2019 added implementation guidance and recurrence](1990-2021-iccopr-external-review-continuity-and-2019-expansion.md)
+- [1990–2021: ICCOPR review baseline correction and later expansion](1990-2021-iccopr-review-baseline-correction-and-expansion.md)
+- [1995–2002: FRESA sunset to report restoration — an observed information gap](1995-2002-fresa-sunset-to-report-restoration-oil-pollution.md)
+- [2000–2002: FRESA pre-sunset preservation attempt, lapse, and later restoration](2000-2002-fresa-pre-sunset-preservation-failure-and-restoration.md)
+- [2000–2011: ICCOPR artifact restoration and the difference between report production and report completeness](2000-2011-iccopr-artifact-restoration-and-reporting-completeness.md)
+- [2000 FRESA preservation: House passage to Senate-calendar stall before sunset](2000-fresa-preservation-house-passage-to-senate-calendar-stall.md)
+- [2002–2009: ICCOPR report restoration did not settle the underlying research-coordination problem](2002-2009-iccopr-report-restoration-vs-program-reproblematization.md)
+- [2009–2010: the five-year ICCOPR planning cadence enters in the post-Deepwater substitute](2009-2010-iccopr-five-year-cadence-enters-after-deepwater.md)
+- [2010–2019 ICCOPR: the ten-year redesign had a five-year legislative predecessor](2010-2019-iccopr-five-year-predecessor-to-ten-year-redesign.md)
+- [2010: parallel five-year review cadences after Deepwater Horizon](2010-parallel-five-year-oil-spill-review-cadences.md)
+- [2011–2015 ICCOPR: from audit finding to recurring planning cycle](2011-2015-iccopr-audit-to-recurring-planning-cycle.md)
+- [ICCOPR 2015–2023: from declared recurrence to executed cycle — and the re-problematization of cycle quality](2015-2023-iccopr-declared-recurrence-to-executed-cycle-and-review.md)
+- [2018 ICCOPR original biennial report recovered: inventory versus coverage crosswalk](2018-iccopr-original-biennial-report-inventory-vs-crosswalk.md)
+- [2018 ICCOPR: measurable priority coverage without a funded execution mandate](2018-iccopr-portfolio-coverage-vs-unfunded-coordination.md)
+- [2019–2021 ICCOPR statutory redesign: Senate-origin evidence for external review and ten-year updates](2019-2021-iccopr-statutory-redesign-senate-origin.md)
+- [2018–2019 ICCOPR: priority coverage as a constructed reporting measure](2019-iccopr-coverage-metric-production-and-reporting-friction.md)
+- [2019 S.2297 introduced → reported: ICCOPR redesign predates committee amendment](2019-s2297-introduced-to-reported-iccopr-clause-diff.md)
+- [2020 ICCOPR biennial report: project-count ambiguity and loss of comparable priority coverage](2020-iccopr-biennial-report-counting-and-coverage-discontinuity.md)
+
 [技术与劳动](../technology-labour/README.md) · [问题史首页](../../README.md)
