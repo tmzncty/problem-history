@@ -8,7 +8,7 @@
 
 晚清的一篇报论，前面说洋纱夺了本地生意，后面却赞许买洋纱来织布。东莞一家厂少用人就能生产同样的货，工人却可能要停工三个月才能学会新手艺。福州一名骑手已经走进小区，手机定位还留在八百米外。深圳一名刚毕业的会计专业学生，上班前已经在读工作文档。四笔账分别记下了什么，又漏掉了谁？
 
-[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [谁教新人](studies/china-technology-labour/episodes/04_school_to_work.md) · [核对原文](studies/china-technology-labour/sources.md)
+[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [谁教新人](studies/china-technology-labour/episodes/04_school_to_work.md) · [一年见习去了哪里](studies/china-technology-labour/1980-2026-graduate-training.md) · [核对原文](studies/china-technology-labour/sources.md)
 
 ## 英美篇
 
