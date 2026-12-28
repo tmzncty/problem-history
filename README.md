@@ -6,9 +6,9 @@
 
 **[省下来的工，算在谁的账上？](studies/china-technology-labour/README.md)**
 
-晚清的一篇报论，前面说洋纱夺了本地生意，后面却赞许买洋纱来织布。东莞一家厂少用人就能生产同样的货，工人却可能要停工三个月才能学会新手艺。福州一名骑手已经走进小区，手机定位还留在八百米外。深圳一名刚毕业的会计专业学生，上班前已经在读工作文档。一名大学生在组队帖里看见，有人把订了哪些 AI 服务也写了上去。五笔账分别记下了什么，又漏掉了谁？
+晚清的一篇报论，前面说洋纱夺了本地生意，后面却赞许买洋纱来织布。东莞一家厂少用人就能生产同样的货，工人却可能要停工三个月才能学会新手艺。福州一名骑手已经走进小区，手机定位还留在八百米外。深圳一名刚毕业的会计专业学生，上班前已经在读工作文档。一名大学生在组队帖里看见，有人把订了哪些 AI 服务也写了上去。五道口一位给模型出题的研究生，给自己买了张放在工位旁的行军床。六笔账分别记下了什么，又漏掉了谁？
 
-[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [谁教新人](studies/china-technology-labour/episodes/04_school_to_work.md) · [一年见习去了哪里](studies/china-technology-labour/1980-2026-graduate-training.md) · [组队帖里的 AI 订阅](studies/china-technology-labour/episodes/05_campus_tokens.md) · [核对原文](studies/china-technology-labour/sources.md)
+[晚清的纱与布](studies/china-technology-labour/episodes/01_weaving.md) · [东莞的转岗机会](studies/china-technology-labour/episodes/02_dongguan.md) · [骑手的三分钟](studies/china-technology-labour/episodes/03_delivery.md) · [谁教新人](studies/china-technology-labour/episodes/04_school_to_work.md) · [一年见习去了哪里](studies/china-technology-labour/1980-2026-graduate-training.md) · [组队帖里的 AI 订阅](studies/china-technology-labour/episodes/05_campus_tokens.md) · [五道口的实习生](studies/china-technology-labour/episodes/06_wudaokou_interns.md) · [核对原文](studies/china-technology-labour/sources.md)
 
 ## 英美篇
 
@@ -22,7 +22,7 @@
 
 | 从哪个问题读起 | 目前可以读到什么 |
 |---|---|
-| 技术与劳动 | [中国篇](studies/china-technology-labour/README.md)五章，[英美篇](studies/technology-labour/README.md)三章。另有[当 AI 增加了维护者的审查工作](studies/technology-labour/2025-2026-postgresql-ai-maintainer-bottleneck.md)这一当代个案 |
+| 技术与劳动 | [中国篇](studies/china-technology-labour/README.md)六章，[英美篇](studies/technology-labour/README.md)三章。另有[当 AI 增加了维护者的审查工作](studies/technology-labour/2025-2026-postgresql-ai-maintainer-bottleneck.md)这一当代个案 |
 | [知识与身份](studies/1949-intellectual-transition/synthesis.md) | 1949—1956 年，知识分子怎样先后进入国家建设、思想改造和科学工作的讨论？另见[选题调查](research/pilot-candidates/knowledge-identity.md) |
 | [文学有什么用](research/pilot-candidates/literature-use.md) | 选题调查与[王尔德 1890 年答辩的原文定位](research/pilot-candidates/sources/wilde-1890-replies.md) |
 | [机器智能](studies/1972-1973-ai-field-coherence/README.md) | 1972—1973 年英国争论中，人工智能算不算一个统一领域？对读[机器能否思考](research/pilot-candidates/machine-thinking.md) |
