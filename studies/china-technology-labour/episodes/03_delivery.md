@@ -1,6 +1,6 @@
 # 三　人到了，手机没到，算谁迟到？
 
-[中国篇](../README.md) · [上一章　东莞](02_dongguan.md) · [史料表](../sources.md)
+[中国篇](../README.md) · [上一章　东莞](02_dongguan.md) · [下一章　谁教新人](04_school_to_work.md) · [史料表](../sources.md)
 
 ```yaml
 episode_id: cn-delivery-time-and-appeals
