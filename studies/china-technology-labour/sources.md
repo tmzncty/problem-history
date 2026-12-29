@@ -141,3 +141,46 @@
 | 牛客[梦溪创坛 388862](https://www.nowcoder.com/jobs/detail/388862)，页首、职责 1–3 及优盛大厦地址。实习僧[趋境科技 inn_f0t7pkizjitn](https://www.shixiseng.com/intern/inn_f0t7pkizjitn?pcm=pc_SearchList)，岗位要求第 5 项及优盛大厦 D 座地址 | 两家企业不同工种。趋境页列截止 2025-04-25、刷新 04-26，按历史广告使用。双休、导师和餐补均为招募表述 |
 | 北京智源人工智能研究院在牛客的[产品 384874](https://www.nowcoder.com/jobs/detail/384874?urlSource=sitemap)、[日常算法 373539](https://www.nowcoder.com/jobs/detail/373539?channel=newCompanyPage&pageSource=5012)、[可转正算法 361027](https://mnowpick.nowcoder.com/m/detail/index?channel=newCompanyPage&jobId=361027&pageSource=5012)、[运营 346781](https://www.nowcoder.com/jobs/detail/346781)。对读职位标题、页首、职责、任职要求及末尾地名 | 研究院与公司分列。两则算法岗是两份招募文本，不假定同期同组或有确定名额。运营第 5 项与页首期限不同，两值并存。未用抓取日期推算发布日期 |
 | 智源 FlagEval [评测操作流程](https://flageval.baai.ac.cn/docs/rules/evaluation-operation-process.html)，私有部署表及实例详情中“推理验证”、正式推理、日志。Offer 岛[月之暗面产品评测实习](https://offerdao.ai/j/agent_wt586pnltpgrqw)，标 2026-12-03，职责 1–3、要求 6 | 技术文档用于分辨试跑、正式运行和查错。聚合站岗位只定位到北京，未核企业原帖。书目题为编者举例，两份材料都不能复原匿名公司的内部流程 |
+
+## 博士后与教师聘任
+
+[第七章](episodes/07_postdoc_teaching.md)及四篇续文查至 2026-12-29。正文中的首试限中国内地高校将应届博士进站、在站承担教学科研、出站考察聘任组合成师资补充办法。单个岗位偏好、博士后留校先例和教师受聘后进站另记。
+
+### 早期制度和不同的聘任顺序
+
+| 文献与定位 | 读法 |
+|---|---|
+| [《国务院公报》1985 年第 20 号](https://www.gov.cn/gongbao/shuju/1985/gwyb198520.pdf#page=12)，第 731—734 页，国发〔1985〕88 号，7 月 5 日转发 5 月 11 日报告，第一、八、九条 | 分开读设站动机、期满去向与在站待遇。两年指一般一站期限。报告不规定全体教师上岗条件 |
+| [北京大学校发〔2004〕21 号](https://www.sis.pku.edu.cn/docs/20180626085501978351.pdf#page=1)，2 月 10 日审议，12 日落款，第一章第 5 项 | 载体另标发布时间 2006-02-22。限制语包括本院系、单一学缘、应届、直接招聘，未指定进站 |
+| [同济大学《师资博士后管理工作暂行办法》](https://deanoffi.tongji.edu.cn/_upload/article/files/11/6a/1ac00a814459a33dd7810cc9e900/e9112286-aeda-4018-8930-520df5d2156e.pdf#page=26)，同人师〔2010〕26 号，2010-04-29 落款，汇编印页 25—27。第 2、4—8、9—11、13—15 条 | [第二篇](2010-2019-postdoc-contracts.md)分别核适用对象、师资名额、站点、津贴、进校日期与考核分流。仅据该版，不推断实发金额或法定工龄起算 |
+| [《厦门大学新聘教师任职条件补充规定》](https://soe.xmu.edu.cn/virtual_attach_file.vsb?afc=VLNC28UNLaLNMkMdlVfL4T2n7lbnRV-RMmlYL7LPLzrkMN-0gihFp2hmCIa0M1yaMYybLYh2U49sLzVfUz-sMz9DLRLaL4GsolW2ozliLlWFLm9bMRVkUlnFLzGiM4LJv2nto4xf6dnACDAxQIb8n2hsptP0CIUJv2nto4x4QrhJQ5v0qIbtpYyDMzNPg4lsMmlaMkbw62W8c&e=.pdf&nid=576504&oid=1969206371&tid=6591#page=1)，第二至五项。对读佘峥[《厦大博士不能留校任教》](https://news.xmu.edu.cn/info/1023/35146.htm)，厦门网 2013-08-09，厦大新闻网 08-11 转载 | 以附件规定的 05-03 为执行日。校外博士进本校站，本校特别优秀者原则上赴境外，特殊学科可申请国内相关站。二年说法见报道，附件第二项未写年数。标题省去了例外 |
+| [国务院办公厅《关于改革完善博士后制度的意见》](https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201512/t20151203_781120.html)，国办发〔2015〕87 号，第（三）（四）项 | 2020 年比例目标、流动科研人员身份和聘用安排。不能当成逐人应聘资格或目标完成情况 |
+| 四川农业大学人事处[《优化人事管理制度 助力学校高质量发展》](https://rsc.sicau.edu.cn/info/1025/3376.htm)，2020-08-03，查“调整师资博士后政策”及其下一段 | 分辨在编新教师受鼓励进站与专职博士后同等条件优先录用 |
+
+### 浙大试点和出站去向
+
+| 文献与定位 | 读法 |
+|---|---|
+| 浙江大学人事处赵雪珍[《浙江大学博士后制度改革创新实践与思考》](https://www.chinapostdoctor.org.cn/35th/img/page/management/4/word/28.pdf#page=1)，正文第 1 页一（一）、第 3—4 页二（一）（二） | [第一篇](2005-2008-zju-postdocs.md)起月、岗位次序和人数的核心来源。按 PDF 内题。回顾文写及 2013 年后工作，非 2005 年签发原件。350、246、251、189 为原数，余数和分组比例为本文复算 |
+| 陈丽、杨红英、徐少风（北京师范大学人事处）[《以师资博士后制度促进人才队伍建设的实践与思考》](https://www.chinapostdoctor.org.cn/35th/img/page/management/4/word/1.pdf#page=30)，印页 25 起，导言跨页段及第三节（二）（三） | 对浙大首试及截至 2014 年三十余校的回顾。对北师大 2013 年入站者待遇和出站情况属本单位记述。未据此估全国岗位覆盖率 |
+| 浙大材化学院[面试会议](https://mse.zju.edu.cn/2006/0228/c35912a1621889/page.htm)，2006-02-28 记 02-22 会议，末两段。[选拔程序](https://mse.zju.edu.cn/2006/0421/c35915a1621976/pagem.htm)，04-21，第 1—5 项 | 同意上报、签约进站、教师受聘分开。十七人未见同一批审批结果 |
+| 高峰，[浙大校报药学院报道](https://zdjy.zju.edu.cn/review/toReview?dbID=23&dbName=ZHEJIANGDAXUEBAO&sysID=44134)，2007-01-09，数据库 sysID 44134，正文快照首段 | 2005 年七人入站及首年成果为院级合计。与材化学院分列 |
+| 材化学院，2006-11-22，[人事处职务评审及名额规定](https://mse.zju.edu.cn/2006/1122/c35915a1621985/page.htm)①—③和[流动站补充规定](https://mse.zju.edu.cn/2006/1122/c35915a1621986/page.htm)二第 3 项、五第 1—2 项。另核[2008 年上半年招聘通知](https://mse.zju.edu.cn/2008/0222/c35912a1622774/page.htm)，02-22，第四部分 | 2007 年统筹下达名额与回顾所述 2008 年 6 月实际限额并存。尚缺校级评审细则、分配表和过渡文件 |
+| 李雅娟[《下一站，大学老师》](https://zqb.cyol.com/html/2019-06/12/nw.D110000zgqnb_20190612_1-05.htm)，《中国青年报》2019-06-12 第 05 版，检索“刘继荣”“最后一名”“发工资的日子”“周转房”和文末化名说明 | 浙大终止招收据此，未得撤销文件。约 72% 与 251/350 相容，未作独立队列。另两位受访者所在校匿名，未得合同、工资单或院方答复。图注的教师人数差额是净增量 |
+
+### 上海市和上海大学
+
+| 文献与定位 | 读法 |
+|---|---|
+| 上海市教委、市人社局、市财政局[沪教委人〔2014〕41 号](https://rsc.shutcm.edu.cn/_t149/2024/0509/c3522a160072/page.htm)，2014-05-28，06-04 印发，第一、三、五、六部分。上海中医药大学转载 | [第三篇](2014-2022-shanghai-postdocs.md)核市属公办本科高校范围、已有经历者裁量、教学量、聘用和年限。转载时间不作首发日 |
+| 上海大学[上大内〔2015〕108 号](https://xxgk.shu.edu.cn/info/1538/6338.htm)，2015-07-06，第 1—5、8、9、12 条。[上大内〔2017〕43 号](https://dangzhengban.shu.edu.cn/info/1033/1370.htm)，2017-04-07，第 1、3—5、8、12—15 条 | 旧版被新版明文废止，2016 年度另有过渡。细读新版第八条第二款的条件编号。文科履历是按条文构造的例子。学院还可提高标准，不能拿旧表核定今天的应聘者 |
+| 上大机电学院[2022 年度申报通知](https://auto.shu.edu.cn/info/1123/11511.htm)，2022-11-10，申报对象 2—4、流程 3、附件 3。上大管理学院[贾迎亚简介](https://ms.shu.edu.cn/info/1266/16166.htm)首段 | 前者可核引用版本、已进站再申报，后者可核一次出站留校。两院材料无同人关系 |
+
+### 中文系和古典文献学
+
+| 文献与定位 | 读法 |
+|---|---|
+| 华东师大校办[2012 年第 2 期](https://u-office.ecnu.edu.cn/_upload/article/files/98/dc/eefbd10e4610bf3e8c02d3a1b6c4/d0eab216-0fee-43d2-8d97-5b9d338956f6.pdf#page=3)，09-14，第 2—3 页跨页段。中文系[《系情简讯》201311](https://zhwx.ecnu.edu.cn/_upload/article/files/3a/de/796c39a3402a9b8250fd2c4e9dbe/d0e5eb0f-268c-4d6e-89c2-210362eea7d4.pdf#page=6)，11-30，第 6—7 页“我系新近招录两名师资博士后” | [第四篇](2012-2026-chinese-departments.md)分别核学校工作计划和教研室报到消息。不能用两人证明全系普遍门槛 |
+| 中文系[201510](https://zhwx.ecnu.edu.cn/_upload/article/files/0a/da/a2cdf0314a5e80bd3544c02eaf02/fcbfde1b-13c2-47dd-bb09-2591f58ec3cd.pdf#page=1)“中文系召开学术委员会扩大会议”及[20160102](https://zhwx.ecnu.edu.cn/_upload/article/files/6b/f1/221e854f4cfda0247d6b3f2c73ef/f10519b3-e023-4316-9f21-6d6f8c136ecb.pdf#page=3)“王平、张强强离职”。华东师大[2025-04-25 专文](https://www.ecnu.edu.cn/info/1094/69338.htm)，检索“张心科”署衔 | 只据公开校务消息及署衔。晨晖学者与师资博士后合同关系、考核结果、转聘节点均不明。离职有个人申请记录 |
+| 上海大学招聘网，[文学院中文系中国古典文献学博士后岗位招聘](https://jobs.shu.edu.cn/Ads/Ads?a=3d6c6a38-2904-4859-8df7-abec4e3dae55)，2026-01-15 落款，第三至五部分。[同学科团队教师岗位](https://jobs.shu.edu.cn/Ads/Ads?a=c76aaa16-8a57-48c1-bd17-f24cff76fdb2)，截止 2026-12-31，页首、岗位要求和岗位职责 | 两页均据校站公开检索索引所录正文，原动态页面未能重开。教师岗职称总栏与细项有异。只作招募文字对读，待查原公告快照、资格审查和实际聘用 |
+| [淮阴师范学院 2026 年长期公开招聘人才公告](https://jdjywpt.jlu.edu.cn/mportal/recruit/details?id=f421943cb914436b953caa1dcba0e54d)，吉林大学就业网所载岗位表第 10、11 行 | 同一专业方向可报两类专任教师岗。应届身份一栏可见，未核拟聘名单，不能据岗位数推算专业需求或实际录用率 |
