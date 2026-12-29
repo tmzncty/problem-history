@@ -142,6 +142,16 @@
 | 北京智源人工智能研究院在牛客的[产品 384874](https://www.nowcoder.com/jobs/detail/384874?urlSource=sitemap)、[日常算法 373539](https://www.nowcoder.com/jobs/detail/373539?channel=newCompanyPage&pageSource=5012)、[可转正算法 361027](https://mnowpick.nowcoder.com/m/detail/index?channel=newCompanyPage&jobId=361027&pageSource=5012)、[运营 346781](https://www.nowcoder.com/jobs/detail/346781)。对读职位标题、页首、职责、任职要求及末尾地名 | 研究院与公司分列。两则算法岗是两份招募文本，不假定同期同组或有确定名额。运营第 5 项与页首期限不同，两值并存。未用抓取日期推算发布日期 |
 | 智源 FlagEval [评测操作流程](https://flageval.baai.ac.cn/docs/rules/evaluation-operation-process.html)，私有部署表及实例详情中“推理验证”、正式推理、日志。Offer 岛[月之暗面产品评测实习](https://offerdao.ai/j/agent_wt586pnltpgrqw)，标 2026-12-03，职责 1–3、要求 6 | 技术文档用于分辨试跑、正式运行和查错。聚合站岗位只定位到北京，未核企业原帖。书目题为编者举例，两份材料都不能复原匿名公司的内部流程 |
 
+## 教模型写算子
+
+[第六章旁记](2026-teaching-models-to-write-kernels.md)，2026-12-29 核读。自述与同期工程记录分列。
+
+| 文献与定位 | 读法 |
+|---|---|
+| intlsy 的狗窝，[《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中》](https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg)，12 月 27 日。原址未能直读，据[凤凰网 28 日附载全文](https://tech.ifeng.com/c/8zDpYUeadDC)正文《碎梦》段、紧接的“大睡”段、“未来的我”首答、“尾记”第二至五段 | 依次可查反馈工作、暂缓工作的主张及本人反驳、转做其他训练的设想和夏日回忆。四天半至五天半由作者举例相加。无法折算人时或新旧岗位数 |
+| [《联合早报》，2026-12-29](https://www.zaobao.com.sg/news/china/story20261229-10217798)，第二段 | 核发文日。报道和转载不能增加独立受访人数 |
+| deepseek-ai，DeepGEMM [合并请求 316](https://github.com/deepseek-ai/DeepGEMM/pull/316)，2026-04-24，首帖测试条件与 DeepSeek-V4-Flash 表第一行 | 八路专家并行，批量按每路词元数，耗时为八路平均。只借表头辨认程序耗时的单位，不作作者本人注意力算子的测量记录 |
+
 ## 博士后与教师聘任
 
 [第七章](episodes/07_postdoc_teaching.md)及前四篇续文查至 2026-12-29。正文中的首试限中国内地高校将应届博士进站、在站承担教学科研、出站考察聘任组合成师资补充办法。单个岗位偏好、博士后留校先例和教师受聘后进站另记。
