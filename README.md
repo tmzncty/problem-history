@@ -26,7 +26,7 @@
 | [知识与身份](studies/1949-intellectual-transition/synthesis.md) | 1949—1956 年，知识分子怎样先后进入国家建设、思想改造和科学工作的讨论？另见[选题调查](research/pilot-candidates/knowledge-identity.md) |
 | [文学有什么用](research/pilot-candidates/literature-use.md) | 选题调查与[王尔德 1890 年答辩的原文定位](research/pilot-candidates/sources/wilde-1890-replies.md) |
 | [机器智能](studies/1972-1973-ai-field-coherence/README.md) | 1972—1973 年英国争论中，人工智能算不算一个统一领域？对读[机器能否思考](research/pilot-candidates/machine-thinking.md) |
-| [制度与标准](studies/institutional-methods/README.md) | 为什么统一公文纸曾经省钱，后来却需要改尺寸？另有[FIPS 撤销例外](research/fips-withdrawal-1998-exceptions.md) |
+| [制度与标准](studies/institutional-methods/README.md) | 为什么统一公文纸曾经省钱，后来却需要改尺寸？另读 [FIPS 撤销例外](research/fips-withdrawal-1998-exceptions.md)与[从王小云的报告到两份 PDF，2004—2026](research/2004-2026-md5-sha1.md) |
 | [国家与治理](studies/technology-labour/1945-1946-s380-to-employment-act-reformulation.md) | 从就业立法到[国会如何获得信息](studies/institutional-methods/1928-1954-reporting-demand-shift.md)。另存[现代国家选题调查](research/pilot-candidates/modern-state-modernization.md) |
 
 路径按读者的问题编排。相邻链接不代表已经证明历史传承。旧文的文件名和引用位置保持不变。
