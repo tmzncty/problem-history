@@ -50,6 +50,24 @@
 | [《中华人民共和国职业教育法》](https://hudong.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620064.html)，2022 年修订，第二十四、五十八条 | 企业培训计划与职工教育经费分列。第五十八条末句指单位安排到职业学校或职业培训机构学习的情形。没有据此认定个人在家学习的工资待遇 |
 | [《中华人民共和国劳动合同法》](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html-1)，第十九条末款、第二十一条、第三十九条第一项、第四十条首款及第二项 | 区分试用期不符合录用条件与不能胜任工作两种事由。正文只比较所需事实，不能据此推断发生了解除合同的行为，亦未作个案合法性裁断 |
 
+## 留任者的健康
+
+[第四章旁记　把离开的人划掉，过去的病假也少了？](1902-2026-healthy-worker-survivors.md)
+
+| 文献与定位 | 可以核实什么，哪些仍待查 |
+|---|---|
+| 广州市海珠区劳动人事争议仲裁委员会，[穗海劳人仲案终字〔2025〕2685-1 号](https://www.haizhu.gov.cn/attachment/7/7874/7874215/10417786.pdf)，2025-06-27，第 2 页答辩、第 3—5 页“关于经济补偿问题”、第 6 页裁决第二项 | 公司谈现场协作、劝退和病史。对读《入职确认书》、月度 OKR 完成率、解除通知及公司庭上所称“合格”。仲裁委认定违法解除，裁给 5,500 元。不能推出分数换算、蓄意压分、实际付款或全公司惯例 |
+| 无锡市锡山区人民法院赵玲洁，[《女职工隐瞒精神病史被发现 单位开除合法吗？》](https://chinajob.mohrss.gov.cn/h5/c/2021-04-07/298081.shtml)，中国就业网 2021-04-07 转载，见“案例介绍”与“法官评析”末段 | 2015 年求职表、2020 年 7 月 1 日通知、单位关于拒录的陈述及工作表现。法院主持调解。转载末句姓氏有异，正文隐去姓名。未见判决原件，不作判赔或普遍录用政策的依据 |
+| D. Li 等，[Longitudinal study of the health of cotton workers](https://doi.org/10.1136/oem.52.5.328)，1995，52 卷，328–331 页，摘要 Methods、Results | 石家庄一厂新工人 110 名，上工前、十周和一年。全组症状变化不回答谁退出 |
+| Y. Zhong 等，[Lung function and symptoms among cotton workers and dropouts three years after the start of work](https://pubmed.ncbi.nlm.nih.gov/12412845/)，2002，8 卷，297–300 页，摘要末五句 | 三年时分组，回看第一年。退出组胸闷和鼻部刺激较常见，特应性比例未更高。依据摘要，不认定退出原因、具体厂址或与上篇逐人相同 |
+| P. Böckerman、M. Haapanen、E. Johansson，[Lost mind, lost job?](https://doi.org/10.1177/23970022241244988)，2024-04-07 在线，Data、Sample construction、式（1）、表 1、表 2 第 2 列及文末讨论自愿离职段 | 芬兰 2001—2017 年登记，缩编观察期 2005—2017 年。主样本 18—59 岁、同一工作场所至少三年。表 2 报 12,547 个工作场所，0.0597（稳健标准误 0.0043）是调整后的离开概率差。规模门槛方法段写至少 20 人，表注写大于 20 人。不可把观察数当企业数，或把离开原场所一律当作被辞退 |
+| E. Andreeva 等，[Depressive symptoms as a cause and effect of job loss in men and women](https://pubmed.ncbi.nlm.nih.gov/26458894/)，BMC Public Health 15, 1045（2015），摘要 Methods、Results | 瑞典 2008、2010 两轮调查，因缩编失业 196 人、缩编后留任 1,462 人、未遇缩编 1,845 人。按 SCL-90 简短分量表分组。区分先前症状与后续症状，量表分组不等于住院诊断，分组显著性也不能直接证明性别差异 |
+| John Tatham，[Mortality of Occupations](https://www.gutenberg.org/files/78617/78617-h/78617-h.htm#Page_125)，载 Thomas Oliver 编，Dangerous Trades，伦敦，John Murray，1902，第 125—126 页，检索 “In his Decennial Supplement” | 据 Tatham 转引 Ogle 关于 1871—1880 年的十年补编，核铁匠、矿工改做杂工等例。未据补编初刊断言首创。所论为职业死亡登记，未见与中国企业之间的传承证据 |
+| [Bias in occupational epidemiology studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC2078501/)，小节 The healthy worker effect；H. M. Arrighi、I. Hertz-Picciotto，[The evolving concept of the healthy worker survivor effect](https://pubmed.ncbi.nlm.nih.gov/8172994/)，Epidemiology 5（1994），189–196 页，摘要 | 前者分入职和退出，后者解释持续选择如何影响暴露与结局的估计，以及内部比较的局限。以此分析名单，不能由术语倒推管理动机 |
+| 编者所见中文社交平台截图，画面标时 2026-12-29 18:46，作者以与人事从业者谈话解释两家企业的差别 | 只作提问缘起。未核原帖、谈话、企业程序及事件总数。正文不以其认定公司行为或个人死因 |
+
+**复算。** 芬兰论文表 1 的两列依次为留下和离开。用原表已舍入的均值，按观察数加权。此前诊断记录比例约为 `(378669 × 1.7% + 170520 × 2.6%) / 549189 ≈ 1.98%`。年均病假天数约为 `(378669 × 2.326 + 170520 × 4.730) / 549189 ≈ 3.072`。与留任组相差约 `3.072 − 2.326 = 0.746` 天。精神障碍诊断来自住院登记，病假资料来自芬兰社会保险机构 Kela，覆盖超过九天等待期的病假。本文合计行只演示用不同名单回查同一段过去的差别，未估计缩编后病假变化。表 2 另以去留为结局，不能把两个百分比相减当作调整结果。
+
 ## 见习与试用
 
 [第四章补论　一年见习去了哪里？](1980-2026-graduate-training.md)　2026-12-28 核。沿着 2022 年二审中双方争执的一份复函回查。下列文件分别涉及分配、招工、培训、档案和未就业服务，按各自对象读取。未据旧文件数据库的状态栏判断今天的效力。
