@@ -1,6 +1,6 @@
 # Roadmap
 
-[中国篇](studies/china-technology-labour/README.md)收录晚清纺织、东莞转岗、平台计时、[从学校到企业的新人培养](studies/china-technology-labour/episodes/04_school_to_work.md)、[校园里的算力与练习机会](studies/china-technology-labour/episodes/05_campus_tokens.md)、[五道口的模型实习](studies/china-technology-labour/episodes/06_wudaokou_interns.md)和[从博士后到教职](studies/china-technology-labour/episodes/07_postdoc_teaching.md)七个案例，日常查证优先处理中国材料。
+[中国篇](studies/china-technology-labour/README.md)收录晚清纺织、东莞转岗、平台计时、[从学校到企业的新人培养](studies/china-technology-labour/episodes/04_school_to_work.md)、[校园里的算力与练习机会](studies/china-technology-labour/episodes/05_campus_tokens.md)、[五道口的模型实习](studies/china-technology-labour/episodes/06_wudaokou_interns.md)、[从博士后到教职](studies/china-technology-labour/episodes/07_postdoc_teaching.md)和[鞍钢的工人怎样参与技术改造](studies/china-technology-labour/episodes/08_ansteel.md)八个案例，日常查证优先处理中国材料。
 
 [英美篇第一版](studies/technology-labour/synthesis.md)已完成。M0 已备校准材料，独立判读未验收。M1 已[选题](research/pilot-decision.md)。M2 完成三组情境的比较。M3 及以后保留为后续设计。当前只执行[研究计划中的复核表](RESEARCH_PLAN.md)。
 

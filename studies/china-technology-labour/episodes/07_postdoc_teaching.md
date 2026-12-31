@@ -1,6 +1,6 @@
 # 七　博士毕业，什么时候得先做一站才能当老师？
 
-[中国篇](../README.md) · [上一章　等录用的实习生](06_wudaokou_interns.md) · [史料与页码](../sources.md#博士后与教师聘任)
+[中国篇](../README.md) · [上一章　等录用的实习生](06_wudaokou_interns.md) · [下一章　鞍钢的换辊建议](08_ansteel.md) · [史料与页码](../sources.md#博士后与教师聘任)
 
 ```yaml
 episode_id: cn-postdoc-teaching
