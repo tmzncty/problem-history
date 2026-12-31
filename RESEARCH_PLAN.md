@@ -27,7 +27,7 @@
 | CN14 | 文科师资博士后独立校点一部古籍，出站时能否折抵论文？ | [上大两部整理本](studies/china-technology-labour/2017-2026-shu-classical-editions.md)与[武大字稿、南大折算表](studies/china-technology-labour/1985-2025-editions-and-review.md)区分评奖、聘任和出站 | 部分已核（2026-12-29）。上大有著作获奖记录，未见个人折抵结论。待查同届文学院工作协议、古籍分类细则或公开且能对上书名与核定栏目的评议记录，尤其核第五条总量与第八条第（3）项能否同时折抵 |
 | CN15 | 古籍整理何时开始按论文篇数计入职称？ | [校书与晋升](studies/china-technology-labour/1945-2000-editors-and-promotion.md)、[篇数条件与成书折算](studies/china-technology-labour/1986-2021-editions-paper-counts.md)分清申请资格、分栏计分和直接折算 | 部分已核（2026-12-29）。1988 年武大个案据追访，1993 年辽宁有社科篇数条件，1994 年有同期批评。南大 2017 年汇编明列整理工程折算，首创未定。待查更早明列整理成果、期刊篇数及职评用途的原件，核南字发〔2018〕21 号与首次执行记录 |
 | CN16 | 从三结合突击队到“一日厂长”，工人提出的改法怎样进入工艺规程？ | [第八章](studies/china-technology-labour/episodes/08_ansteel.md)和[史料表](studies/china-technology-labour/sources.md#鞍钢与三结合)分查提议、试验、鉴定、批准、职代会职权和 2022 年改写。2026 年群聊仅证当代读法 | 证据不足（2026-12-31 部分已核）。已核 1960 年报告、1961 年草案、公司史与厂内案例。换辊建议有实施报道，未核签批人。取得同一项目建议单、试验鉴定、审批记录或规程修订页后重开 |
-| CN16a | 沙叶记述的小松讲课照片，能把鞍钢经验传到日本的证据推进到哪一步？ | [第八章续篇](studies/china-technology-labour/ansteel-ishikawa-work-groups.md)及[查证记录](studies/china-technology-labour/ansteel-ishikawa-work-groups.md#照片查证记录)区分接触、讲授和企业采用，保留丰田、欧美各自的制度来源 | 证据不足（2026-12-31 部分已核）。核到沙叶日文追忆印页 330 和松尾博志著作书目，未见书内印页 187 的原图。取得原页、同图早本、同期讲义或接收企业具体采纳记录后重开。板书与改制分判 |
+| CN16a | 沙叶记述的小松讲课照片，能把鞍钢经验传到日本的证据推进到哪一步？ | [第八章续篇](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md)及[查证记录](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md#照片查证记录)区分接触、讲授和企业采用，保留丰田、欧美各自的制度来源 | 证据不足（2026-12-31 部分已核）。核到沙叶日文追忆印页 330 和松尾博志著作书目，未见书内印页 187 的原图。取得原页、同图早本、同期讲义或接收企业具体采纳记录后重开。板书与改制分判 |
 
 ### 英美篇保留复核
 
