@@ -314,3 +314,30 @@
 | [鞍钢股份质检计量中心党委〈深入一线解决问题 画好改革发展“同心圆”〉](https://nginx-agxwcm.newsansteel.cn/agxwcm/epaper/content/202504/22/c16618.html)，2025-04-22，“七个一”活动前三项说明。刘金宇、王寅[〈微创新 实现效率效益双提升〉](https://nginx-agxwcm.newsansteel.cn/agxwcm/epaper/content/202604/07/c174929.html)，2026-04-07，鞍千公司过滤作业区 1 号主泵段 | 前者明引 2022 年改写，建议、审核、修订分项统计，不能相除。后者只明列技术骨干和班组职工，不能推定有管理人员参加，也不能推定没有 |
 | 马斯克 [X 原帖](https://x.com/elonmusk/status/2138183686206173687)及[存档](https://elonmuskarchive.org/posts/2138183686206173687)，杨立昆 [X 回复](https://x.com/ylecun/status/2138270972406841504)及[对话镜像](https://www.teapawt.org/ylecun/status/2138270972406841504)，2026 年 12 月，比较身份、活动、评价期限三处 | 原帖地址按状态号列出，文本据存档和镜像核对。两人都允许一人兼做两种工作。没有把表态当作公司内部用工办法，也没有把镜像重复计证 |
 | IT 之家远洋〈公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战〉，截图显示 2026-12-31 19:45:58。同晚读者提供的四条中文群聊节录，20:07—20:11 | 私人供稿，仅保留讨论所需短句，省略账号、昵称与截图。材料能定位一次中文类比，不能证明转帖路径、全群共识或制度传承 |
+
+## 鞍钢经验传到哪里
+
+[第八章续篇](ansteel-ishikawa-work-groups.md) · [照片查证记录](ansteel-ishikawa-work-groups.md#照片查证记录) · 2026-12-31 核。鞍钢厂内沿革见[前表](#鞍钢与三结合)。本表只追查各地为什么组织工人参与，以及能否证明具体的借鉴关系。
+
+### 沙叶看见的照片与各地的读法
+
+| 文献与定位 | 能证明什么，仍缺什么 |
+|---|---|
+| [《人間石川馨と品質管理》刊行说明](https://www.juse.jp/ishikawa/kikakusho.pdf#page=4)，B1，1993-09-23 刊。沙叶〈石川馨先生の思い出〉[第 12 章印页 330](https://www.juse.jp/ishikawa/ningen/Ch12_20150519.pdf#page=4)，已核页面图像。对读[英文版](https://www.juse.or.jp/english/archives/pdf/Ch12_Ver2_150717.pdf#page=4) Sha Yie 署名段 | 依日文印页下端页码定位。1978 年 5 月是访日会面，1979 年 3 月下旬是石川馨到北京内燃机厂。讲课照片的拍摄日期未交代。英译与日文出自同一篇追忆，不重复计证 |
+| 松尾博志《断固たる決断：小松製作所の奇蹟：河合良成の機略縦横に学ぶ…》，青葉出版，1978.11。[国会图书馆书目](https://ndlsearch.ndl.go.jp/books/R100000002-I000001393845)，NDL 书志 ID 000001393845，DH22-928，[数字本](https://doi.org/10.11501/11953543)。[CiNii BA3104031X](https://ci.nii.ac.jp/ncid/BA3104031X)“注記” | 书目可核版次线索、题名、作者、页数和连载来源。印页 187 据沙叶回忆，书目没有确认该页插图。未见原图、图说和当日教案。报纸连载先查「社史・挿話」，不能假定成书所加照片必见于连载 |
+| [日本《昭和 44 年 年次世界経済報告》](https://www5.cao.go.jp/keizai3/sekaikeizaiwp/wp-we69/wp-we69-s0008.html)，参考资料第八章中国，检“③　企業管理改革”。相馬胤和，[〈中国の鉄鋼業〉](https://doi.org/10.2355/tetsutohagane1955.62.12_1587)，《鉄と鋼》62 卷 12 号，1976-10-01，1587—1590 页，[印页 1588 第二节](https://tetsutohagane.net/articles/search/files/62/12/KJ00003568500.pdf#page=2)，署名据[当期目录](https://www.jstage.jst.go.jp/browse/tetsutohagane/62/12/_contents/-char/ja) | 一处讲革命委员会，一处侧重自力更生。姓名按目录，勿沿用扫描识别误字。两文见证概念的传播和含义变化，没有交代丰田改变工作程序 |
+| Charles Bettelheim，[Cultural Revolution and Industrial Organization in China](https://www.sttpml.org/wp-content/uploads/2014/10/Charles_Bettelheim_Cultural_Revolution_and_IndusBookZZ.org_.pdf#page=17)，Alfred Ehrenfeld 英译，Monthly Review Press，1974，序及正文印页 17—18，检 Anshan Constitution | 序说明 1971 年在华访问和巴黎讲座。正文是作者记录的中方解释，证明有观察和转述，不能推出法国企业已实施 |
+| 崔之元[〈鞍钢宪法与后福特主义〉](https://www.aisixiang.com/data/12756.html)开头及注 4。赵亮、闫海[〈“鞍钢宪法”对外传播的典型影响事例考论〉](https://www.scribd.com/document/759544707/%E9%9E%8D%E9%92%A2%E5%AE%AA%E6%B3%95-%E5%AF%B9%E5%A4%96%E4%BC%A0%E6%92%AD%E7%9A%84%E5%85%B8%E5%9E%8B%E5%BD%B1%E5%93%8D%E4%BA%8B%E4%BE%8B%E8%80%83%E8%AE%BA)，《中国冶金教育》2020 年第 2 期，109—113 页，第一节四项、第二节及结论 | 后篇为网络所见期刊复制件，双栏转录有串行，按小节分读。托马斯、迈斯纳两书及“喜岸”的归引问题据赵、闫考证转述，未逐页复校其底本。石川馨线索另核上列日文追忆。未把沉默当作从未接触的证据 |
+
+### 有记录的借鉴和可比较的工厂
+
+| 文献与定位 | 能证明什么，仍缺什么 |
+|---|---|
+| 《トヨタ自動車75年史》[第 1 部第 2 章第 7 节第 1 项](https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section7/item1.html)末段、[提案制度年表](https://www.toyota.co.jp/jpn/company/history/75years/data/company_information/management_and_finances/management/tqm/change.html)及[英文年表](https://www.toyota-global.com/company/history_of_toyota/75years/data/company_information/management_and_finances/management/tqm/change.html)1951、1961、1962 年 | 前者记斋藤尚一访美与推行，年表并记丰田英二，明指福特为参考。1951 年 5 月设制度，6 月已有提案实施。另核 1961 年 6 月推行全面质量控制、1962 年 11 月开始质量会议 |
+| 同书[超市方式](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html)，检 Lockheed、subsequent process，[看板推广](https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html)，检 all plants in 1963 | 日期采用丰田自述，区分方法线索、试用与全厂铺开。洛克希德报道为丰田追述，未据当年原刊复核。不能把物流方法的起源当作整个丰田生产方式的唯一来源 |
+| [石川馨纪念文集英译第 10 章](https://www.juse.or.jp/english/archives/pdf/Ch10_Ver2_150717.pdf#page=4)，10.2 The Birth of QC Circle，检 eight foremen、April 1962、Matsuyama | 核座谈诉求、创刊、号召组织小组和首个登记案例。全国组织的起点与丰田本厂推行的时间分记。1961 年座谈时间据回顾，不能仅因晚于 1960 年认定有传播 |
+| [丰田 1985-09-12 通报](https://global.toyota/en/detail/7802449)，前三段及训练内容第 3 项。Paul Adler，[“Democratic Taylorism”](https://faculty.marshall.usc.edu/Paul-Adler/research/democratic%20taylorism-toyota%20pro.pdf#page=2)，收入 Steve Babson 编 Lean Work，检 General Motors、Jidoka、Standardized work | 区分已接待 8 批约 250 人与计划接待约 90 人。阿德勒记述合资动机、报警、六十秒和作业标准。合资厂的操作不能推成通用全部工厂的常规 |
+| [ERIC ED203191](https://files.eric.ed.gov/fulltext/ED203191.pdf#page=65)，1980 年 11 月，检 Scanlon Plans at Donnelly, Dana, Herman Miller，首三项要素 | 美国回顾材料，区分 1930 年代提出、四五十年代试行。生产委员会、跨部门审查和奖金分享是这套安排的特征，不能据此推算各厂实付 |
+| E. L. Trist、K. W. Bamforth，[1951 年论文](https://doi.org/10.1177/001872675100400101)，Human Relations 第 4 卷，[手工采煤小组一节](https://www.uv.es/%3Dgonzalev/PSI%20ORG%2006-07/ARTICULOS%20RRHH%20SOCIOTEC/Trist%20Long%20Wall%20Method%20HR%201951.pdf#page=5)，检 Responsible Autonomy | 论文追溯机械化前的工作安排。1951 年是发表年，不能写成研究所于该年发明自主小组 |
+| [Hans-Böckler-Stiftung 德国企业参与史](https://www.boeckler.de/de/boeckler-impuls-100-jahre-betriebsverfassung-eine-erfolgsgeschichte-23266.htm)，检 Montan-Mitbestimmungsgesetz。[挪威四家企业试验时间](https://www.ilpc.org.uk/Portals/7/2014/Documents/PaperUpload/ILPC2014paper-Great%20and%20small%20vision%202014-03-31_20140331_105354.pdf#page=9)，检 four Norwegian companies。Guest、Knox、Warhurst [社会技术系统研究综述](https://journals.sagepub.com/doi/10.1177/00187267221092674)，连读 US coalmine、Norway、Sweden 三处 | 德国是煤钢行业治理层面的制度日期。挪威考察职工董事与现场民主，另有小组试验。美国煤矿的推广表决提供反例。三者分别记录，不能拼成一家企业的前后变化 |
+| 沃尔沃[1970 年代回顾](https://www.volvocars.com/intl/media/press-releases/1426428099CF0478/)，1974 年 Kalmar 段。Thomas Sandberg，[“Volvo Kalmar – twice a pioneer”](https://www.freyssenet.com/files/Enriching%20Production%20-complete%20book_0.pdf#page=99)，Åke Sandberg 编 Enriching Production，数字版，印页 87—89，第 1.1、1.2 及 2 节 | 厂方写小组和运载车，研究者另述托斯兰达用工困难、卡尔马作业周期与中央控制。此处是卡尔马早期布置，不能把后来乌德瓦拉的整车装配方式写进这个车间 |
