@@ -27,6 +27,20 @@
 | [黄浩苑，半月谈记者，2016-03-16，新浪财经转载（来源栏新华网）](https://finance.sina.com.cn/roll/2016-03-16/doc-ifxqhfvp1132726.shtml)，〈广东东莞“机器换人”观察：机器人来袭，饭碗能保吗？〉，“换岗平稳有序”末段袁雄斌、“就业结构发生变化”首段陈海波 | 同期报道 HTML 全文（非 OCR，未校原刊及采访录音），无稳定页栏。企业经理称培训协议要求全员培训；另一企业工人经历三轮竞争。前者为合同要求的口述而非验收，后者不提供企业名与入选日期；两者均无培训工资和实付记录。对两种名额安排的存在有中等强度证据，不能据此推出覆盖比例或免费带薪 |
 | [Yu Huang，2018-07-07，Made in China Journal](https://madeinchinajournal.com/2018/07/07/robot-threat-robot-dividend-china/)，〈Robot Threat or Robot Dividend? A Struggle between Two Lines〉，检索 “In 2016, I visited one of these programmes in Dongguan” 段 | 后出研究者对 2016 年东莞培训现场的记述，HTML 版本，无稳定页栏，非 OCR；未见课程原价目表。另见课程收费 6000/15800 元和多数受访项目学员有技术背景的观察，仅作市场培训异质性的对照；不是工人原话或同厂队列统计，不与前述报道个案相加 |
 
+## 辞职以前就想学的那门课
+
+[第二章旁记](2016-2027-time-to-learn-ai.md)所问的是离开时的理由。材料截至 2027-01-01，同一人的计划、回忆和连载合读。
+
+| 文献与定位 | 读法 |
+|---|---|
+| Neo《Neo的失业手记》，2027-01-01 收到的转交文本。第一节送学前后，第二节三项理由，第三节走访，第四节自述资历与打算 | 开篇为 2026-12-31 夜，末署 2027 年元旦。未核首发、身份、单位、收入和离职手续。只摘与问题有关的文字，原稿未公开附载 |
+| 袁晓辉访何秋剑，[《离开国企，创业做个体》](https://qitongshe.com/article/5614156899659812)，转载页标 2025-06-23。首问及第一次接单后关于焦虑的问答 | 受访人自述 2023 年离职，后来才定下学什么。转行结果不能回填为最初动机 |
+| [彼岸京华教育访刘春喜](https://article.beaconedu.com/%E8%BE%9E%E8%81%8C%E5%AD%A6ai%E4%B8%A4%E5%B9%B4%E5%90%8E%EF%BC%9A%E6%8B%BF%E5%88%B0%E7%BE%8E%E5%9B%BD%E7%A1%95%E5%A3%AB%E5%AD%A6%E4%BD%8D%EF%BC%8C%E8%B8%8F%E4%B8%8A%E8%AF%BB%E5%8D%9A%E8%B7%AF-steven/)，2026-04-14，第一节。抖音“Kim哥的AI日记”[第 1 天](https://www.douyin.com/video/7684899443334258667)、[第 8 天](https://www.douyin.com/video/7690043042800072612)，2026-09-13、09-27 | 前者原址跳回首页，据检索摘录，带招生宣传背景。后者只核检索所见题名、文案和日期，未核视频及劳动关系。均未据此认定在职时间不足 |
+| Will Wolf，[计划](https://willwolf.io/2016/07/29/my-open-source-machine-learning-masters-in-casablanca-morocco/)（2016-07-29，Why Not Graduate School 第 3 项，Why the OSMLM 第 4 项）、[入职自述](https://willwolf.io/2017/09/09/joining-asapp/)（2017-09-09，开头）、[回顾](https://willwolf.io/2018/02/03/practical-guide-open-source-ml-masters/)（2018-02-03，开头及 Building a curriculum） | 三篇来自同一人。可核其所述工余不足及全职自修，个人课程名里的硕士带引号 |
+| [智联招聘《2025 春季职场人跳槽情况调研报告》](https://hulianhutongshequ.cn/upload/tank/report/2025/202503/3/1bcae860ba974595bd42514c536d3ab0.pdf)，导言、AI 职业意愿及裸辞两节 | 37,980 份平台样本。意向不能充作实际流动，也不提供为学习而离职的交叉人数 |
+| [香港科大商学院研究说明](https://bm.hkust.edu.hk/bizinsight/2026/10/ai-workplace-perceptions-and-preparedness-workers)，2026-10-29；[《香港01》](https://global.hk01.com/%E7%A4%BE%E4%BC%9A%E6%96%B0%E9%97%BB/60378502/%E7%A7%91%E5%A4%A7%E8%B0%83%E6%9F%A5-%E9%80%BE7%E6%88%90%E5%8F%97%E8%AE%BF%E8%81%8C%E4%BA%BA%E5%B8%B8%E7%94%A8ai%E4%BD%866%E6%88%90%E6%B2%A1%E5%8F%97%E8%AE%AD-%E9%80%BE4%E6%88%90%E4%BA%BA%E6%80%95ai%E6%8D%9F%E9%A5%AD%E7%A2%97)，检“50.3%” | 校方核调查期与总数，报道核缺时间的说法。未核分题基数，不用总数相乘 |
+| [Study.com，AI Career Confidence and Readiness](https://study.com/resources/ai-career-confidence-survey.html)，开头、雇主支持与技能障碍两节 | 千名雇员自报。未据此估计中国或全球比例 |
+
 ## 配送　谁可以更正迟到记录
 
 | 文献与定位 | 读法 |
