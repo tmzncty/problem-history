@@ -29,6 +29,7 @@
 | CN16 | 从三结合突击队到“一日厂长”，工人提出的改法怎样进入工艺规程？ | [第八章](studies/china-technology-labour/episodes/08_ansteel.md)和[史料表](studies/china-technology-labour/sources.md#鞍钢与三结合)分查提议、试验、鉴定、批准、职代会职权和 2022 年改写。2026 年群聊仅证当代读法 | 证据不足（2026-12-31 部分已核）。已核 1960 年报告、1961 年草案、公司史与厂内案例。换辊建议有实施报道，未核签批人。取得同一项目建议单、试验鉴定、审批记录或规程修订页后重开 |
 | CN16a | 沙叶记述的小松讲课照片，能把鞍钢经验传到日本的证据推进到哪一步？ | [第八章续篇](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md)及[查证记录](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md#照片查证记录)区分接触、讲授和企业采用，保留丰田、欧美各自的制度来源 | 证据不足（2026-12-31 部分已核）。核到沙叶日文追忆印页 330 和松尾博志著作书目，未见书内印页 187 的原图。取得原页、同图早本、同期讲义或接收企业具体采纳记录后重开。板书与改制分判 |
 | CN17 | “情商”“情绪管理”“向上管理”何时被用来解释本可追问分工、工时和考核的争议？ | [第九章](studies/china-technology-labour/episodes/09_workplace_blame.md)与[出处](studies/china-technology-labour/sources.md#老板批评错了)对读同一事件的当事人说法、专栏建议与网评 | 部分已核（2027-01-01）。2006—2007 年有连续个案，2016 年有公开论战，2020 年有明确归责。待按固定栏目逐年抽样、去重，区分自保建议与能力判词，另查图一原帖 |
+| CN17a | 国营厂把职工意见归为思想问题以后，谁还会受理原来的困难与建议？ | [第九章前篇](studies/china-technology-labour/1949-1996-factory-thought-work.md)与[史料表](studies/china-technology-labour/sources.md#工厂里的思想工作)对读工会检讨、定额、技术建议、家访和供水 | 部分已核（2027-01-01）。1956 年已见工会干部怕受批评而不敢过问生活的报道。追国棉二厂陈嘉太的建议簿、试验记录和抚顺钢厂炼钢车间供水回访。未证与后来的情商培训直接传承 |
 
 ### 英美篇保留复核
 
