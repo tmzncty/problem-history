@@ -31,6 +31,7 @@
 | CN17 | “情商”“情绪管理”“向上管理”何时被用来解释本可追问分工、工时和考核的争议？ | [第九章](studies/china-technology-labour/episodes/09_workplace_blame.md)与[出处](studies/china-technology-labour/sources.md#老板批评错了)对读同一事件的当事人说法、专栏建议与网评 | 部分已核（2027-01-01）。2006—2007 年有连续个案，2016 年有公开论战，2020 年有明确归责。待按固定栏目逐年抽样、去重，区分自保建议与能力判词，另查图一原帖 |
 | CN17a | 国营厂把职工意见归为思想问题以后，谁还会受理原来的困难与建议？ | [第九章前篇](studies/china-technology-labour/1949-1996-factory-thought-work.md)与[史料表](studies/china-technology-labour/sources.md#工厂里的思想工作)对读工会检讨、定额、技术建议、家访和供水 | 部分已核（2027-01-01）。1956 年已见工会干部怕受批评而不敢过问生活的报道。追国棉二厂陈嘉太的建议簿、试验记录和抚顺钢厂炼钢车间供水回访。未证与后来的情商培训直接传承 |
 | CN17b | 国企改革中原政工干部去了哪里，企业文化、人力资源和心理培训各接过了什么？ | [第九章续考](studies/china-technology-labour/1980-2025-political-work-careers.md)与[史料表](studies/china-technology-labour/sources.md#政工干部的去向)对读人员、职责与课程 | 部分已核（2027-01-01）。见生产一线、兼职、留任、离岗再就业及新部门用旧人。追中华企业 1995—1996 年两份人员表和同厂前后两版讲义，分别核原部门去向、新部门来路、教材传递 |
+| CN18 | 宗庆后在世时宏胜已接了哪些活，娃哈哈老职工换签后还能凭什么分红？ | [第十章](studies/china-technology-labour/episodes/10_wahaha.md)与[史料表](studies/china-technology-labour/sources.md#娃哈哈的订单和分红)并读订单、股东登记、内部份额和个人合同 | 证据不足（2027-01-01 部分核验）。2007 年已有生产现场，2018 年回购与此后分配、2025 年巢湖主管换签与 2026 年离职可分期。仅在取得逐厂交割或派单记录、持股会名册或裁判、同人换签前后分配与工龄结算原件时重开 |
 
 ### 英美篇保留复核
 
