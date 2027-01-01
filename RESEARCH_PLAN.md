@@ -30,6 +30,7 @@
 | CN16a | 沙叶记述的小松讲课照片，能把鞍钢经验传到日本的证据推进到哪一步？ | [第八章续篇](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md)及[查证记录](studies/china-technology-labour/1930s-2026-ansteel-ishikawa-work-groups.md#照片查证记录)区分接触、讲授和企业采用，保留丰田、欧美各自的制度来源 | 证据不足（2026-12-31 部分已核）。核到沙叶日文追忆印页 330 和松尾博志著作书目，未见书内印页 187 的原图。取得原页、同图早本、同期讲义或接收企业具体采纳记录后重开。板书与改制分判 |
 | CN17 | “情商”“情绪管理”“向上管理”何时被用来解释本可追问分工、工时和考核的争议？ | [第九章](studies/china-technology-labour/episodes/09_workplace_blame.md)与[出处](studies/china-technology-labour/sources.md#老板批评错了)对读同一事件的当事人说法、专栏建议与网评 | 部分已核（2027-01-01）。2006—2007 年有连续个案，2016 年有公开论战，2020 年有明确归责。待按固定栏目逐年抽样、去重，区分自保建议与能力判词，另查图一原帖 |
 | CN17a | 国营厂把职工意见归为思想问题以后，谁还会受理原来的困难与建议？ | [第九章前篇](studies/china-technology-labour/1949-1996-factory-thought-work.md)与[史料表](studies/china-technology-labour/sources.md#工厂里的思想工作)对读工会检讨、定额、技术建议、家访和供水 | 部分已核（2027-01-01）。1956 年已见工会干部怕受批评而不敢过问生活的报道。追国棉二厂陈嘉太的建议簿、试验记录和抚顺钢厂炼钢车间供水回访。未证与后来的情商培训直接传承 |
+| CN17b | 国企改革中原政工干部去了哪里，企业文化、人力资源和心理培训各接过了什么？ | [第九章续考](studies/china-technology-labour/1980-2025-political-work-careers.md)与[史料表](studies/china-technology-labour/sources.md#政工干部的去向)对读人员、职责与课程 | 部分已核（2027-01-01）。见生产一线、兼职、留任、离岗再就业及新部门用旧人。追中华企业 1995—1996 年两份人员表和同厂前后两版讲义，分别核原部门去向、新部门来路、教材传递 |
 
 ### 英美篇保留复核
 
