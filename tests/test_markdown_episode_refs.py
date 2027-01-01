@@ -80,10 +80,10 @@ class MarkdownEpisodeReferenceTests(unittest.TestCase):
 
     def test_checked_in_studies_are_valid(self) -> None:
         counts = validate_studies(REPO_ROOT / "studies")
-        self.assertEqual(counts, {"episodes": 14, "relations": 11})
+        self.assertEqual(counts, {"episodes": 15, "relations": 12})
 
     def test_chapter_indexes_link_each_episode(self) -> None:
-        for name, expected in (("china-technology-labour", 8), ("technology-labour", 3)):
+        for name, expected in (("china-technology-labour", 9), ("technology-labour", 3)):
             folder = REPO_ROOT / "studies" / name
             index = (folder / "README.md").read_text(encoding="utf-8")
             chapters = sorted((folder / "episodes").glob("*.md"))
