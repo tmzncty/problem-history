@@ -1,6 +1,6 @@
 # 八　运焦皮带上的辊子，谁说了算？
 
-[中国篇](../README.md) · [上一章　从博士后到教职](07_postdoc_teaching.md) · [史料与定位](../sources.md#鞍钢与三结合)
+[中国篇](../README.md) · [上一章　从博士后到教职](07_postdoc_teaching.md) · [下一章　老板批评错了](09_workplace_blame.md) · [史料与定位](../sources.md#鞍钢与三结合)
 
 ```yaml
 episode_id: cn-ansteel-worker-participation
