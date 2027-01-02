@@ -4,6 +4,8 @@
 
 **当前先查中国的技术与劳动。** [中国篇](studies/china-technology-labour/README.md)和[出处](studies/china-technology-labour/sources.md)按本地争议组织。优先寻找当事人自己留下的文本、账册、规则与同期报道。每次只查一项，不把英美分期或术语直接套过来。
 
+**第二章旁记（2027-01-01，专题核查）**　[为了学 AI 辞职的人有多少？](studies/china-technology-labour/2016-2027-time-to-learn-ai.md) 已辨明个案中的先后次序，人数证据不足。待有覆盖离职者、同人记录实际主动离职与决定时学习动机的调查再估。此项不改变 CN1 的东莞样本和复核状态。
+
 ### 中国篇优先
 
 | 编号 | 待查问题 | 可以怎样改变正文 | 状态 |
